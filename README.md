@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Amit Randive</h1>
+<h1 align="center">Hi , I am Amit .</h1>
 <h3 align="center">building strong foundation in c and c++ and a relentless passion for technology. Exploring the frontiers of Ai tools and intelligent agents. Self driven learner and adapting quickly.</h3>
 
 - 📫 Email: **amit.s.randive@gmail.com**
